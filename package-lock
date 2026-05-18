@@ -1,0 +1,30 @@
+{
+  "name": "bots",
+  "lockfileVersion": 2,
+  "requires": true,
+  "packages": {
+    "": {
+      "dependencies": {
+        "discord.js": "^14.0.0",
+        "axios": "^1.4.0",
+        "dotenv": "^16.0.3"
+      }
+    },
+    "node_modules/discord.js": {
+      "version": "14.0.0",
+      "resolved": "https://registry.npmjs.org/discord.js/-/discord.js-14.0.0.tgz",
+      "integrity": "sha512-some-hash",
+      "dependencies": {}
+    },
+    "node_modules/axios": {
+      "version": "1.4.0",
+      "resolved": "https://registry.npmjs.org/axios/-/axios-1.4.0.tgz",
+      "integrity": "sha512-some-hash"
+    },
+    "node_modules/dotenv": {
+      "version": "16.0.3",
+      "resolved": "https://registry.npmjs.org/dotenv/-/dotenv-16.0.3.tgz",
+      "integrity": "sha512-some-hash"
+    }
+  }
+}
